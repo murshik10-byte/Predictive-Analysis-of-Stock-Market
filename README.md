@@ -1,7 +1,5 @@
 # Predictive-Analysis-of-Stock-Market
 
-#  Predictive Analysis of Stock Market Trends
-
 ##  Overview
 
 This project focuses on predicting stock market trends using Machine Learning techniques. Historical stock data from leading technology companies is analyzed to identify patterns and forecast future stock closing prices. The project demonstrates the complete data science workflow, including data preprocessing, exploratory data analysis (EDA), model building, and performance evaluation.
